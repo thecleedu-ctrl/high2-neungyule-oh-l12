@@ -1,0 +1,30 @@
+{
+ "name": "고2 영어 1·2과 1학기 중간고사 대비",
+ "short_name": "고2 영어 1·2과",
+ "description": "더클영어학원 · 영어1 능률[오선영] 고2 영어 1·2과 1학기 중간고사 대비",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#eef1f6",
+ "theme_color": "#1d4e89",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
